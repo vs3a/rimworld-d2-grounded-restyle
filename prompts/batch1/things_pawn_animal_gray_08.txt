@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game animal sprites (east = side view facing right, north = seen from behind, south = seen from the front). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. BODY STYLE: keep the game's simplified chunky animal anatomy exactly as in the source: legs are only short rounded stubs where the source shows them, never add longer legs, knees, paws, toes or extra limbs; head, ears, tail, horns and body proportions stay the same. CONSISTENCY: every view and animation frame of the same animal (and same sex) must use identical colors, markings and feather/fur pattern; follow the source colors of each cell. COLOR RULE: these sprites are tinted in-game by species fur color, so render each animal as a light neutral white-to-light-gray base with full shading values and no hue; skeletons stay bone gray; keep only small existing colored accents. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: goose (flying, animation frame 4: keep the exact wing pose of the source), south view
+R1C2: goose (flying, animation frame 5: keep the exact wing pose of the source), east view
+R1C3: goose (flying, animation frame 5: keep the exact wing pose of the source), north view
+R1C4: goose (flying, animation frame 5: keep the exact wing pose of the source), south view
+R1C5: goose (flying, animation frame 6: keep the exact wing pose of the source), east view
+R2C1: goose (flying, animation frame 6: keep the exact wing pose of the source), north view
+R2C2: goose (flying, animation frame 6: keep the exact wing pose of the source), south view
+R2C3: goose (flying, animation frame 7: keep the exact wing pose of the source), east view
+R2C4: goose (flying, animation frame 7: keep the exact wing pose of the source), north view
+R2C5: goose (flying, animation frame 7: keep the exact wing pose of the source), south view
+R3C1: goose (flying, animation frame 8: keep the exact wing pose of the source), east view
+R3C2: goose (flying, animation frame 8: keep the exact wing pose of the source), north view
+R3C3: goose (flying, animation frame 8: keep the exact wing pose of the source), south view
+R3C4: goose, north view
+R3C5: goose, south view
+R4C1: guinea pig (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), east view
+R4C2: guinea pig (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), north view
+R4C3: guinea pig (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), south view
+R4C4: guinea pig, east view
+R4C5: guinea pig, north view
+R5C1: guinea pig, south view
+R5C2: guinea pig, east view
+R5C3: guinea pig, north view
+R5C4: guinea pig, south view
+R5C5: hare / snowhare (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), east view
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

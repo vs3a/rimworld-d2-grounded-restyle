@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. COLOR RULE: render every object in neutral grayscale only (no hue), with a full value range from near-white highlights to dark shadows, because the game tints these sprites by material color; only keep the small existing colored accents as they are. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: ancient locker bank, north view — An ancient, rusted bank of lockers.
+R1C2: ancient locker bank, south view
+R1C3: ancient machine, east view — A large ancient machine case filled with unknown machinery.
+R1C4: ancient machine, south view
+R1C5: mechanoid slag chunk — The remains of a smashed mechanoid.
+R2C1: mechanoid slag chunk
+R2C2: mechanoid slag chunk
+R2C3: mechanoid slag chunk
+R2C4: mechanoid slag chunk
+R2C5: mechanoid slag chunk
+R3C1: mechanoid slag chunk
+R3C2: mechanoid slag chunk
+R3C3: mechanoid slag chunk
+R3C4: mechanoid slag chunk
+R3C5: mechanoid slag chunk
+R4C1: mechanoid slag chunk
+R4C2: ancient mech gestator, east view — An ancient mech gestator.
+R4C3: ancient mech gestator, north view
+R4C4: ancient mech gestator, south view
+R4C5: ancient mega-cannon platform — A mounting platform that once held some sort of cannon.
+R5C1: ancient mega-cannon platform
+R5C2: ancient mega-cannon platform
+R5C3: ancient microwave — An ancient device for heating food.
+R5C4: ancient operating table, east view — A table once used for surgical operations.
+R5C5: ancient operating table, north view
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

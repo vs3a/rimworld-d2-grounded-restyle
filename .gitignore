@@ -1,0 +1,14 @@
+# whitelist: only pipeline code, prompt texts, overrides and the finished mod
+/*
+!/.gitignore
+!/README.md
+!/tools/
+!/mod_src/
+!/prompts/
+!/overrides/
+!/mod_D2_combined/
+__pycache__/
+*.log
+# Magnific account data (node/creation ids, signed URLs)
+/prompts/**/*.json
+/prompts/*.json

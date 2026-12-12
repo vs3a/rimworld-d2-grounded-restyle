@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. COLOR RULE: render every object in neutral grayscale only (no hue), with a full value range from near-white highlights to dark shadows, because the game tints these sprites by material color; only keep the small existing colored accents as they are. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: wall lamp spikecore, east view
+R1C2: wall lamp spikecore_menu icon
+R1C3: wall lamp spikecore, north view
+R1C4: wall lamp spikecore, south view
+R1C5: techist autodoor_menu icon
+R2C1: techist autodoor_mover
+R2C2: techist shelf, east view
+R2C3: techist shelf, north view
+R2C4: techist shelf, south view
+R2C5: techist shelf small, east view
+R3C1: techist shelf small, north view
+R3C2: techist shelf small, south view
+R3C3: techist table1x2, east view
+R3C4: techist table1x2, north view
+R3C5: techist table2x2, north view
+R4C1: techist table2x4, east view
+R4C2: techist table2x4, north view
+R4C3: techist table3x3, north view
+R4C4: techist column
+R4C5: techist lamp standing
+R5C1: wall lamp techist, east view
+R5C2: wall lamp techist_menu icon
+R5C3: wall lamp techist, north view
+R5C4: wall lamp techist, south view
+R5C5: altar totemic1x1, east view
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game animal sprites (east = side view facing right, north = seen from behind, south = seen from the front). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. BODY STYLE: keep the game's simplified chunky animal anatomy exactly as in the source: legs are only short rounded stubs where the source shows them, never add longer legs, knees, paws, toes or extra limbs; head, ears, tail, horns and body proportions stay the same. CONSISTENCY: every view and animation frame of the same animal (and same sex) must use identical colors, markings and feather/fur pattern; follow the source colors of each cell. COLOR RULE: these sprites are tinted in-game by species fur color, so render each animal as a light neutral white-to-light-gray base with full shading values and no hue; skeletons stay bone gray; keep only small existing colored accents. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: dessicated chimera (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), east view
+R1C2: dessicated chimera (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), north view
+R1C3: dessicated chimera (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), south view
+R1C4: dessicated chimera (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), east view
+R1C5: dessicated chimera (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), north view
+R2C1: dessicated chimera (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), south view
+R2C2: dessicated chimera (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), east view
+R2C3: dessicated chimera (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), north view
+R2C4: dessicated chimera (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), south view
+R2C5: dessicated chimera (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), east view
+R3C1: dessicated chimera (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), north view
+R3C2: dessicated chimera (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), south view
+R3C3: devourer (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), east view
+R3C4: devourer (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), north view
+R3C5: devourer (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), south view
+R4C1: toughspike (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), east view
+R4C2: dessicated_toughspike_north  (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), north view
+R4C3: toughspike (desiccated corpse: shrivelled dried hide over bones; follow the source silhouette, skeleton only where the source shows bones), south view
+R4C4: fleshmass nucleus
+R4C5: ghoul barb, north view
+R5C1: ghoul barb, south view
+R5C2: ghoul barb, east view
+R5C3: ghoul barb, north view
+R5C4: ghoul barb, south view
+R5C5: ghoul barb, east view
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

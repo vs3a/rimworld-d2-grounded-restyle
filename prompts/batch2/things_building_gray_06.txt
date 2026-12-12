@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. COLOR RULE: render every object in neutral grayscale only (no hue), with a full value range from near-white highlights to dark shadows, because the game tints these sprites by material color; only keep the small existing colored accents as they are. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: ancient terminal, north view — An ancient computer terminal.
+R1C2: ancient terminal, south view
+R1C3: animal bed — A soft bed for animals to sleep on.
+R1C4: animal sleeping box — A small box for animals to sleep in.
+R1C5: animal sleeping spot — Designates a spot on the ground where animals should sleep.
+R2C1: animal bed
+R2C2: cave exit — A rope line which links to the surface above.
+R2C3: comms console, east view — Allows radio contact with other factions and orbital traders.
+R2C4: comms console, north view
+R2C5: comms console, south view
+R3C1: crashed shuttle
+R3C2: orbital trade beacon — Required for orbital trading.
+R3C3: egg box — A box with soft material made to hold eggs.
+R3C4: gibbet cage_menu icon
+R3C5: ground-penetrating scanner — A sensor unit used by researchers to search for buried resources.
+R4C1: long-range mineral scanner, north view — A lateral sensor unit used by researchers to detect a specific type of mineral across the planet.
+R4C2: long-range mineral scanner, south view
+R4C3: long-range mineral scanner
+R4C4: multi-analyzer — Increases research speed when placed near hi-tech research bench and unlocks new research projects.
+R4C5: sarcophagus, east view — An ornamented burial receptacle for the honored dead.
+R5C1: sarcophagus, north view
+R5C2: sarcophagus, east view
+R5C3: sarcophagus, north view
+R5C4: imperial shuttle — A spacer-tech uranium-powered shuttle designed for transit between surface and orbit, or between moons of a…
+R5C5: cooler, east view — An air-cooling machine that fits into a wall.
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

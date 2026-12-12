@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game item icons. STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Each cell shows exactly what its label says; different dishes/items must look clearly different from each other, and keep the same number of pieces or portions as the source. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: map — A map that shows the way to a location of interest.
+R1C2: map, east view
+R1C3: map, north view
+R1C4: map, south view
+R1C5: map, east view
+R2C1: map, north view
+R2C2: map, south view
+R2C3: psilocap (stack a) — The fruiting body of a hallucinogenic fungus.
+R2C4: psilocap (stack b)
+R2C5: beam repeater — An ultratech weapon that emits gamma ray laser bursts in a rapid sequence.
+R3C1: scattergun — A compact short-range shotgun designed to be mounted on a sentry drone.
+R3C2: unique beam repeater — A beam repeater with customized parts.
+R3C3: unique beam repeater
+R3C4: unique beam repeater
+R3C5: unique beam repeater
+R4C1: unique beam repeater
+R4C2: unique bolt-action rifle — A bolt-action rifle with customized parts.
+R4C3: unique bolt-action rifle
+R4C4: unique bolt-action rifle
+R4C5: unique charge lance — A charge lance with customized parts.
+R5C1: unique charge lance
+R5C2: unique charge lance
+R5C3: unique greatbow — A greatbow with customized parts.
+R5C4: unique greatbow
+R5C5: unique greatbow
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game item icons. STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. Each cell shows exactly what its label says; different dishes/items must look clearly different from each other, and keep the same number of pieces or portions as the source. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: shield core — A piece of ultratechnology that can generate a momentum-repulsor shield.
+R1C2: autopistol — An ancient pattern blowback-operated self-loading pistol.
+R1C3: bolt-action rifle — An ancient pattern bolt-action rifle.
+R1C4: greatbow — A powerful greatbow.
+R1C5: recurve bow — A recurve bow.
+R2C1: short bow — A simple short selfbow made from a single piece of wood.
+R2C2: heavy charge blaster — A pulse-charged rapid-fire blaster for area suppressive fire.
+R2C3: light charge blaster — A pulse-charged rapid-fire blaster for area fire.
+R2C4: charge lance — A pulse-charged rail-assisted lance weapon.
+R2C5: EMP grenades — Electromagnetic pulse grenades damaging to electronic equipment.
+R3C1: frag grenades — Old-school fragmentation grenades.
+R3C2: incendiary launcher — A wide-barreled incendiary bolt launcher.
+R3C3: inferno cannon — An incendiary-shot mini-artillery device.
+R3C4: LMG — A gas-operated light machine gun.
+R3C5: molotov cocktails — Glass bottles filled with flammable liquid, with a burning cloth in the neck.
+R4C1: needle gun — A long-range weapon used by mechanoids.
+R4C2: pila — Pila are spears for throwing.
+R4C3: revolver — An ancient pattern double-action revolver.
+R4C4: pump shotgun — An ancient design of shotgun that emits a tight-packed spray of pellets.
+R4C5: thump cannon — A breaching explosive launcher used by mechanoids.
+R5C1: foam sprayer — A high-pressure firefoam sprayer usually mounted on a turret.
+R5C2: fine meal (standard version: mix of meat and vegetables; stack a) — A complex dish assembled with care from a variety of ingredients.
+R5C3: fine meal (standard version: mix of meat and vegetables; stack b)
+R5C4: fine meal (standard version: mix of meat and vegetables; stack c)
+R5C5: fine meal (meat version: meat-heavy dish; stack a)
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

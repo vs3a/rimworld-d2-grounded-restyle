@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game item icons. STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Each cell shows exactly what its label says; different dishes/items must look clearly different from each other, and keep the same number of pieces or portions as the source. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: frostfish (stack b) — Large bioengineered fish created for long-distance shipping.
+R1C2: frostfish (stack c)
+R1C3: guppy (stack a) — A small, colorful freshwater fish.
+R1C4: guppy (stack b)
+R1C5: guppy (stack c)
+R2C1: marlin (stack a) — Large oceanic fish with spear-like snouts usually found in temperate and tropical waters.
+R2C2: marlin (stack b)
+R2C3: marlin (stack c)
+R2C4: piranha (stack a) — A freshwater fish with sharp teeth and powerful jaws.
+R2C5: piranha (stack b)
+R3C1: tilapia (stack a) — Hardy freshwater fish, common in warm rivers and lakes.
+R3C2: tilapia (stack b)
+R3C3: tilapia (stack c)
+R3C4: toxfish (stack a) — A fish that has been mutated by polluted water.
+R3C5: toxfish (stack b)
+R4C1: toxfish (stack c)
+R4C2: tuna (stack a) — Large migratory fish that inhabit warm seas.
+R4C3: tuna (stack b)
+R4C4: tuna (stack c)
+R4C5: alpha thrumbo horn — An alpha thrumbo's horn.
+R5C1: archean seed (stack a) — The seed of an archean tree.
+R5C2: archean seed (stack b)
+R5C3: archean seed (stack c)
+R5C4: porcupine quill
+R5C5: sentience catalyst — A single-use dose of mechanites used to enhance neural pathways in animals, permanently increasing their…
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

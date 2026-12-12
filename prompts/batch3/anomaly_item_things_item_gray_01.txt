@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game item icons. STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Each cell shows exactly what its label says; different dishes/items must look clearly different from each other, and keep the same number of pieces or portions as the source. COLOR RULE: render every object in neutral grayscale only (no hue), with a full value range from near-white highlights to dark shadows, because the game tints these sprites by material color; only keep the small existing colored accents as they are. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: shard animal pulser — A one-use broad-wave psychic effector created from a dark archotech shard.
+R1C2: shard insanity lance, east view — A limited-use psychic effector.
+R1C3: shard insanity lance, south view
+R1C4: shard shock lance — A limited-use psychic effector.
+R1C5: shard shock lance, east view
+R2C1: shard shock lance, north view
+R2C2: shard shock lance, south view
+R2C3: tome, south view — A book which explores dark psychic powers, the void hidden under space, and the dreams of evil…
+R2C4: horaxian axe
+R2C5: horaxian club
+R3C1: horaxian gladius
+R3C2: horaxian knife
+R3C3: horaxian mace
+R3C4: hellcat rifle — A versatile assault rifle with good range, decent power, and good accuracy.
+R3C5: monolith fragment — A broken-off fragment of the void monolith.
+R4C1: monolith fragment
+R4C2: monolith fragment
+R4C3: monolith fragment
+R4C4: monolith fragment
+R4C5: revenant flesh chunk — A strip of leathery, desiccated flesh that sloughed off a revenant when it was harmed.
+R5C1: deadlife shell (stack a) — An artillery shell packed with a dust-like substance that, after exploding into a cloud, will settle on…
+R5C2: deadlife shell (stack b)
+R5C3: deadlife shell (stack c)
+R5C4: ghoul resurrection serum — A capsule of thick grey fluid containing a mixture of deadlife dust and advanced biochemicals.
+R5C5: mind-numb serum — A syringe of clear, viscous fluid.
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

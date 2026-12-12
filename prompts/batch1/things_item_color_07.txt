@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game item icons. STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. Each cell shows exactly what its label says; different dishes/items must look clearly different from each other, and keep the same number of pieces or portions as the source. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: meat_human (stack a)
+R1C2: meat_human (stack b)
+R1C3: meat_human (stack c)
+R1C4: meat_small (stack a)
+R1C5: meat_small (stack b)
+R2C1: meat_small (stack c)
+R2C2: herbal medicine (stack a) — A pack of herbal concoctions extracted from the healroot plant.
+R2C3: herbal medicine (stack b)
+R2C4: herbal medicine (stack c)
+R2C5: medicine (stack a) — A kit of industrial-era medical equipment.
+R3C1: medicine (stack b)
+R3C2: medicine (stack c)
+R3C3: milk — Milk from an animal.
+R3C4: neutroamine (stack a) — A synthetic precursor chemical.
+R3C5: neutroamine (stack b)
+R4C1: neutroamine (stack c)
+R4C2: pemmican (stack a) — A preserved mashed mixture of fat and plant food.
+R4C3: pemmican (stack b)
+R4C4: pemmican (stack c)
+R4C5: agave fruit — Raw agave fruit.
+R5C1: berries — Assorted berries.
+R5C2: corn — Raw corn.
+R5C3: hay (stack a) — Nutrient-rich grasses and shoots, harvested and compacted for storage.
+R5C4: hay (stack b)
+R5C5: hay (stack c)
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

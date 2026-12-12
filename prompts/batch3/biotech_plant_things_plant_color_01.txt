@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game plant sprites (side view, base at the bottom). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each plant's species shape from the source (trunk, leaf and cap shapes); only re-render the surface, do not redesign the plant. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: brambles_polluted
+R1C2: brambles_polluted
+R1C3: chokevine
+R1C4: grass
+R1C5: grass
+R2C1: gray grass — Gray grass refers to a variety of species of wild toxin-adapted grass.
+R2C2: gray grass
+R2C3: gray grass
+R2C4: gray grass (dry dead stubble)
+R2C5: moss
+R3C1: moss
+R3C2: pebble cactus — A small cactus that resembles a cluster of pebbles.
+R3C3: pebble cactus
+R3C4: pebble cactus
+R3C5: rat palm tree — A tree similar to a palm tree with dense surface roots.
+R4C1: rat palm tree
+R4C2: rat palm tree
+R4C3: ripthorn — A short toxin-adapted shrub that looks like a dense, tough tangle of thorny branches.
+R4C4: ripthorn
+R4C5: ripthorn
+R5C1: ripthorn (leafless, bare branches)
+R5C2: shrub low
+R5C3: shrub low
+R5C4: chopped stump — A stump left behind after a polluted tree has been felled.
+R5C5: chopped stump
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

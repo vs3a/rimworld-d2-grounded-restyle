@@ -1,0 +1,1 @@
+fix5_anomaly_building:building fix5_anomaly_humanlike:humanlike fix5_biotech_plant:plant fix5_core_building:building fix5_core_humanlike:humanlike fix5_core_plant:plant fix5_odyssey_animal:animal fix5_royalty_humanlike:humanlike

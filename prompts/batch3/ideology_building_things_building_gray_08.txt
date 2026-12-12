@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. COLOR RULE: render every object in neutral grayscale only (no hue), with a full value range from near-white highlights to dark shadows, because the game tints these sprites by material color; only keep the small existing colored accents as they are. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: icon buddhist
+R1C2: ideogram — A large image drawn on the ground and reinforced with metal edges.
+R1C3: icon christian
+R1C4: icon hindu
+R1C5: icon hindu
+R2C1: icon islamic
+R2C2: icon islamic
+R2C3: icon morbid
+R2C4: icon morbid
+R2C5: icon totemic
+R3C1: icon totemic
+R3C2: kneel pillow, east view — A pillow on which believers kneel while observing rituals, praying, or discussing.
+R3C3: kneel pillow, north view
+R3C4: kneel pillow, south view
+R3C5: kneel sheet, east view — A sheet on which believers kneel while observing rituals, praying, or discussing.
+R4C1: kneel sheet, north view
+R4C2: kneel sheet, south view
+R4C3: lectern, east view — A slanted platform that holds a text in front of a speaker.
+R4C4: lectern, north view
+R4C5: lectern, south view
+R5C1: loudspeaker, east view — A large loudspeaker for playing music.
+R5C2: loudspeaker_glow
+R5C3: loudspeaker, north view
+R5C4: loudspeaker, south view
+R5C5: neural supercharger, east view — A neuron-sensitizing device that can deliver one neural supercharge each day.
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

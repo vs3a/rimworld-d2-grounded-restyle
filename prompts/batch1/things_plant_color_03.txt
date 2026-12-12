@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game plant sprites (side view, base at the bottom). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. Keep each plant's species shape from the source (trunk, leaf and cap shapes); only re-render the surface, do not redesign the plant. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: daylily — A cultivated flower with wide petals and a short lifespan.
+R1C2: devilstrand — This fragile mushroom was genetically engineered to produce a silk net that is both difficult to tear and…
+R1C3: devilstrand
+R1C4: devilstrand (young immature plant)
+R1C5: glowstool — A small brown mushroom typically found in caves.
+R2C1: glowstool
+R2C2: grass / tall grass — Wild grass.
+R2C3: grass / tall grass
+R2C4: anima grass — A grass infused with luminous microorganisms.
+R2C5: anima grass
+R3C1: anima grass
+R3C2: grass / yellow grass (dry dead stubble) — Wild grass.
+R3C3: haygrass — A mixture of nutrient-rich grasses which yield large amounts of hay.
+R3C4: haygrass (young immature plant)
+R3C5: healroot
+R4C1: healroot immature (young immature plant)
+R4C2: hop plant — A flowering crop that yields hops, an essential ingredient in beer.
+R4C3: moss — Wild moss that grows in clumps in areas of low light and cool temperatures.
+R4C4: moss
+R4C5: moss (leafless, bare branches)
+R5C1: moss (leafless, bare branches)
+R5C2: pincushion cactus — A short cactus.
+R5C3: plant_sowing
+R5C4: potato plant — A highly nutritious tuber.
+R5C5: potato plant (young immature plant)
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

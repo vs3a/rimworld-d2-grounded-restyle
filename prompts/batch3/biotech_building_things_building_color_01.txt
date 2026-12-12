@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: toy box — A toy box containing many small toys.
+R1C2: growth vat, east view — A vat of fluid which can gestate an embryo or accelerate a child's growth.
+R1C3: growth vat, south view
+R1C4: growth vat glow_horizontal
+R1C5: growth vat glow_vertical
+R2C1: growth vat top, east view
+R2C2: growth vat top, south view
+R2C3: hemogen amplifier, east view — This device leaves a deathrester in a hemogen-amplified state so they gain more hemogen from any hemogen…
+R2C4: hemogen amplifier, north view
+R2C5: hemogen amplifier, south view
+R3C1: hemogen amplifier
+R3C2: mechband antenna, east view — A mech-band signaling device.
+R3C3: mechband antenna, north view
+R3C4: mechband antenna, south view
+R3C5: mechband antenna
+R4C1: blood torch — A specially-treated wooden torch that produces a red light over a large area.
+R4C2: redtorch_menu icon
+R4C3: wastepack atomizer, east view — A glittertech device that deconstructs toxic wastepacks into inert gases using advanced molecular processes.
+R4C4: wastepack atomizer, north view
+R4C5: wastepack atomizer, south view
+R5C1: wastepack atomizer, east view
+R5C2: wastepack atomizer, north view
+R5C3: toxifier generator — This electrical generator very slowly pollutes the terrain in a radius around it while producing energy.
+R5C4: mech recharger, east view — Lightweight mechanoids can recharge here.
+R5C5: mech recharger, north view
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

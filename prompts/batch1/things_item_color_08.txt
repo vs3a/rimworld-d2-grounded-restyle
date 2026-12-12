@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game item icons. STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. Each cell shows exactly what its label says; different dishes/items must look clearly different from each other, and keep the same number of pieces or portions as the source. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: hops — Raw hops.
+R1C2: potatoes — Raw potatoes.
+R1C3: psychoid leaves — Raw cut leaves of a psychoid plant.
+R1C4: raw fungus — Raw fungus.
+R1C5: rice — Raw rice.
+R2C1: smokeleaf leaves — Raw cut leaves of a smokeleaf plant.
+R2C2: plasteel (stack a) — Advanced spacer tech structural material.
+R2C3: plasteel (stack b)
+R2C4: plasteel (stack c)
+R2C5: EMP shell (stack a) — A shell filled with batteries and antennas, for generating an electromagnetic pulse when detonated.
+R3C1: EMP shell (stack b)
+R3C2: EMP shell (stack c)
+R3C3: firefoam shell (stack a) — A pressurized shell filled with fire-retardant foam.
+R3C4: firefoam shell (stack b)
+R3C5: firefoam shell (stack c)
+R4C1: high-explosive shell (stack a) — A shell filled with high explosives.
+R4C2: high-explosive shell (stack b)
+R4C3: high-explosive shell (stack c)
+R4C4: incendiary shell (stack a) — A shell filled with flammable gel and a small explosive charge.
+R4C5: incendiary shell (stack b)
+R5C1: incendiary shell (stack c)
+R5C2: silver (stack b) — This metal is mostly used as a commodity currency.
+R5C3: silver (stack c)
+R5C4: steel (stack a) — An iron-carbon metal alloy used for building a huge variety of structures, weapons, and machines.
+R5C5: steel (stack b)
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

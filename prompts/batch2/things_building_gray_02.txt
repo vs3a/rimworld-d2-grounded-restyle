@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. COLOR RULE: render every object in neutral grayscale only (no hue), with a full value range from near-white highlights to dark shadows, because the game tints these sprites by material color; only keep the small existing colored accents as they are. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: autodoor — Divides rooms.
+R1C2: door simple_menu icon
+R1C3: door — Divides rooms.
+R1C4: fence gate_menu icon
+R1C5: fence gate, east view — A simple gate made of posts and crossbars.
+R2C1: fence gate, south view
+R2C2: armchair, east view — A large, soft, comfy seat.
+R2C3: armchair, north view
+R2C4: armchair, south view
+R2C5: bed, east view — A cozy mattress and sheets on a frame for resting.
+R3C1: bed, north view
+R3C2: bed, south view
+R3C3: bedroll, east view — A simple bed that lays on the floor, usually made of cloth or leather, often lined with fur.
+R3C4: bedroll, north view
+R3C5: bedroll, south view
+R4C1: double bedroll, east view — A simple double-wide bed that lays on the floor, usually made of cloth or leather, often lined with fur.
+R4C2: double bedroll, north view
+R4C3: double bedroll, south view
+R4C4: double bed, east view — A simple double-wide bed that fits two people.
+R4C5: double bed, north view
+R5C1: double bed, south view
+R5C2: double sleeping spot, east view — Designates a spot on the ground where two people should sleep together.
+R5C3: double sleeping spot, north view
+R5C4: double sleeping spot, south view
+R5C5: hospital bed, east view — A bed specially designed for use in hospitals.
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game item icons. STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. Each cell shows exactly what its label says; different dishes/items must look clearly different from each other, and keep the same number of pieces or portions as the source. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: textbook, north view — A book which focuses on teaching skills.
+R1C2: textbook, south view
+R1C3: textbook, east view
+R1C4: textbook, north view
+R1C5: textbook, south view
+R2C1: ambrosia (stack a) — A soft, rare fruit.
+R2C2: ambrosia (stack b)
+R2C3: beer (stack a) — The first beverage besides water ever consumed by mankind.
+R2C4: beer (stack b)
+R2C5: go-juice (stack a) — A synthetic performance-enhancing drug developed for space marines during the early days of interplanetary…
+R3C1: go-juice (stack b)
+R3C2: smokeleaf joint (stack a) — Smokeleaf leaves prepared in small rolls for smoking.
+R3C3: smokeleaf joint (stack b)
+R3C4: smokeleaf joint (stack c)
+R3C5: luciferium (stack a) — A concoction of mechanites that dramatically improve the body's functioning in all respects.
+R4C1: luciferium (stack b)
+R4C2: penoxycyline (stack a) — A drug for preventing infections before they take hold.
+R4C3: penoxycyline (stack b)
+R4C4: psychite tea (stack a) — A fragrant tea infused with leaves of the psychoid plant.
+R4C5: psychite tea (stack b)
+R5C1: psychite tea (stack c)
+R5C2: wake-up (stack b) — A synthetic stimulant.
+R5C3: dye (stack a) — Dye extracted from a tinctoria plant.
+R5C4: dye (stack b)
+R5C5: dye (stack c)
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

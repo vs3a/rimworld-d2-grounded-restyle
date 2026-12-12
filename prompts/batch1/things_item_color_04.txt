@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game item icons. STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. Each cell shows exactly what its label says; different dishes/items must look clearly different from each other, and keep the same number of pieces or portions as the source. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: fine meal (meat version: meat-heavy dish; stack b) — A complex dish assembled with care from a variety of ingredients.
+R1C2: fine meal (meat version: meat-heavy dish; stack c)
+R1C3: fine meal (vegetarian version: vegetables only, no meat; stack a)
+R1C4: fine meal (vegetarian version: vegetables only, no meat; stack b)
+R1C5: fine meal (vegetarian version: vegetables only, no meat; stack c)
+R2C1: carnivore fine meal (stack a) — A complex dish assembled with care from meat ingredients.
+R2C2: carnivore fine meal (stack b)
+R2C3: carnivore fine meal (stack c)
+R2C4: vegetarian fine meal (stack a) — A complex dish assembled with care from vegetarian ingredients.
+R2C5: vegetarian fine meal (stack b)
+R3C1: vegetarian fine meal (stack c)
+R3C2: lavish meal (standard version: mix of meat and vegetables; stack a)
+R3C3: lavish meal (standard version: mix of meat and vegetables; stack b)
+R3C4: lavish meal (standard version: mix of meat and vegetables; stack c)
+R3C5: lavish meal (meat version: meat-heavy dish; stack a)
+R4C1: lavish meal (meat version: meat-heavy dish; stack b)
+R4C2: lavish meal (meat version: meat-heavy dish; stack c)
+R4C3: lavish meal (vegetarian version: vegetables only, no meat; stack a)
+R4C4: lavish meal (vegetarian version: vegetables only, no meat; stack b)
+R4C5: lavish meal (vegetarian version: vegetables only, no meat; stack c)
+R5C1: carnivore lavish meal (stack a)
+R5C2: carnivore lavish meal (stack b)
+R5C3: carnivore lavish meal (stack c)
+R5C4: vegetarian lavish meal (stack a)
+R5C5: vegetarian lavish meal (stack b)
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

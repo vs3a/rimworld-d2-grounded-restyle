@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>D2 Grounded Restyle</name>
+  <author>D2 Restyle</author>
+  <packageId>D2Restyle.GroundedRealism</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Repainted vanilla sprites in a grounded, semi-realistic painted style (2x resolution): items, plants, animals, buildings, mechanoids, apparel and hair. Heads, blueprints and wall/fence atlases stay vanilla. Toggle each group (items, plants, animals, mechanoids, buildings, apparel, hair, bodies) in Options > Mod Settings > D2 Grounded Restyle; changes apply after a restart. Safe to add or remove mid-save.</description>
+</ModMetaData>

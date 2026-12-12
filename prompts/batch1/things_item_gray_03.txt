@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game item icons. STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. Each cell shows exactly what its label says; different dishes/items must look clearly different from each other, and keep the same number of pieces or portions as the source. COLOR RULE: render every object in neutral grayscale only (no hue), with a full value range from near-white highlights to dark shadows, because the game tints these sprites by material color; only keep the small existing colored accents as they are. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: cloth (stack a) — Cloth woven from organic fibers.
+R1C2: cloth (stack b)
+R1C3: cloth (stack c)
+R1C4: component — Miscellaneous gears, capacitors, circuit boards, tubes, wheels, sensors, wires, chips, processors, and other…
+R1C5: advanced component — Advanced computing and energy-directing machinery, miniaturized and hardened for the most demanding…
+R2C1: leather (stack a)
+R2C2: leather (stack b)
+R2C3: meat_insect (stack a)
+R2C4: meat_insect (stack b)
+R2C5: meat_insect (stack c)
+R3C1: glitterworld medicine (stack a) — A kit of advanced ultra-tech medical supplies, probably manufactured on a distant glitterworld.
+R3C2: glitterworld medicine (stack b)
+R3C3: glitterworld medicine (stack c)
+R3C4: reinforced barrel — A large barrel for projectile-based weapons like mortars.
+R3C5: antigrain warhead (stack a) — An ultra-tech warhead powered by a grain of antimatter.
+R4C1: antigrain warhead (stack b)
+R4C2: antigrain warhead (stack c)
+R4C3: smoke shell (stack a) — A shell that generates a cloud of smoke when detonated, obscuring incoming shots and preventing turrets from…
+R4C4: smoke shell (stack b)
+R4C5: smoke shell (stack c)
+R5C1: silver (stack a) — This metal is mostly used as a commodity currency.
+R5C2: stone blocks (stack a)
+R5C3: stone blocks (stack b)
+R5C4: stone blocks (stack c)
+R5C5: uranium (stack a) — A dark, heavy metal.
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

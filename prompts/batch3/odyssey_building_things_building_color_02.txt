@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: ancient plant pot — A large cracked pot with dead soil.
+R1C2: busted television, east view — A shattered television set.
+R1C3: busted television, north view
+R1C4: ancient ammo box — A container of ancient ammunition.
+R1C5: ancient ammo box
+R2C1: ancient military generator — A small rusted generator.
+R2C2: busted mortar — A shattered mortar emplacement.
+R2C3: busted mortar
+R2C4: busted mortar
+R2C5: ancient mining charge — An explosive device used to quickly blast through rock.
+R3C1: ancient mining charge
+R3C2: ancient mining charge
+R3C3: ancient mining charge
+R3C4: medicine pallet — A pallet containing old medical supplies.
+R3C5: medicine pallet / survival meal pallet — A pallet containing old medical supplies.
+R4C1: survival meal pallet — A pallet containing survival meals.
+R4C2: component box — A box filled with valuable components.
+R4C3: component box
+R4C4: chemfuel canister — A sealed canister of chemfuel.
+R4C5: chemfuel canister
+R5C1: sealed container_open
+R5C2: advanced component box — A box of advanced components, well-preserved and potentially valuable.
+R5C3: advanced component box
+R5C4: steel scrap box — A box filled with steel scrap.
+R5C5: steel scrap box
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

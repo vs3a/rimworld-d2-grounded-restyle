@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game plant sprites (side view, base at the bottom). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. Keep each plant's species shape from the source (trunk, leaf and cap shapes); only re-render the surface, do not redesign the plant. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: smashed stump — The remnants of a tree destroyed by damage.
+R1C2: smashed stump
+R1C3: timbershroom — A tall brown mushroom with a long stem.
+R1C4: timbershroom
+R1C5: timbershroom
+R2C1: tinctoria — A genetically-engineered flower-like crop which secretes a self-altering dye.
+R2C2: tinctoria
+R2C3: tinctoria
+R2C4: tinctoria
+R2C5: bamboo tree — A fast-growing tree-like plant that grows in dense groves.
+R3C1: bamboo tree (leafless, bare branches)
+R3C2: SNOW OVERLAY LAYER for bamboo tree: draw ONLY the white snow clumps, no branches, leaves or plant parts
+R3C3: birch tree — A temperate-biome tree known for its thin, white, paper-like bark.
+R3C4: birch tree (young immature plant)
+R3C5: birch tree (leafless, bare branches)
+R4C1: birch tree (leafless, bare branches, young immature plant)
+R4C2: SNOW OVERLAY LAYER for birch tree: draw ONLY the white snow clumps, no branches, leaves or plant parts
+R4C3: SNOW OVERLAY LAYER for birch tree: draw ONLY the white snow clumps, no branches, leaves or plant parts
+R4C4: cecropia tree — One of the most common rainforest trees.
+R4C5: cecropia tree (young immature plant)
+R5C1: cecropia tree (leafless, bare branches)
+R5C2: cecropia tree (leafless, bare branches, young immature plant)
+R5C3: SNOW OVERLAY LAYER for cecropia tree: draw ONLY the white snow clumps, no branches, leaves or plant parts
+R5C4: SNOW OVERLAY LAYER for cecropia tree: draw ONLY the white snow clumps, no branches, leaves or plant parts
+R5C5: cocoa tree — A tropical tree that produces chocolate, genetically engineered to sweeten its own product, and survive in…
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

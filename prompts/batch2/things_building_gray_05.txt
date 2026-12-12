@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. COLOR RULE: render every object in neutral grayscale only (no hue), with a full value range from near-white highlights to dark shadows, because the game tints these sprites by material color; only keep the small existing colored accents as they are. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: table (1x2), north view
+R1C2: table (2x2), north view
+R1C3: table (2x4), east view
+R1C4: table (2x4), north view
+R1C5: table (3x3), north view
+R2C1: wall lamp, east view — A wall-mounted lamp that lights an area using electricity.
+R2C2: wall lamp_menu icon
+R2C3: wall lamp, north view
+R2C4: wall lamp, south view
+R2C5: chess table — The ancient game of kings.
+R3C1: flatscreen television, east view — A high-tech flat-screen television with crystal-clear image and rich color.
+R3C2: flatscreen television, north view
+R3C3: flatscreen television, south view
+R3C4: Game-of-Ur board, east view — Dating from 2500BC, this exciting yet infuriating board game can be played by one or two people.
+R3C5: Game-of-Ur board, north view
+R4C1: Game-of-Ur board, south view
+R4C2: Game-of-Ur board
+R4C3: hoopstone ring — A simple ancient game played with stones and a large ring in the ground.
+R4C4: horseshoes pin — A simple ancient game played with a horseshoes and a large pin in the ground.
+R4C5: megascreen television, east view — A huge, high-tech television.
+R5C1: megascreen television, north view
+R5C2: megascreen television, south view
+R5C3: mini-slugger — An automatic turret-mounted slug-thrower.
+R5C4: auto-mortar
+R5C5: ancient terminal, east view — An ancient computer terminal.
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

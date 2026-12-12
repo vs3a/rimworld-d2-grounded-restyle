@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. COLOR RULE: render every object in neutral grayscale only (no hue), with a full value range from near-white highlights to dark shadows, because the game tints these sprites by material color; only keep the small existing colored accents as they are. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: grav field extender — An ultratech device used to increase the size of a gravship.
+R1C2: gravship shield generator — A shielding device that can protect a gravship.
+R1C3: large thruster, east view — An advanced chemfuel thruster with a heat-resistant vacstone liner.
+R1C4: large thruster, south view
+R1C5: life support unit, east view — A unit connected to the orbital platform's larger life support network.
+R2C1: lifesupport unit_menu icon
+R2C2: life support unit, north view
+R2C3: mechanoid ship chunk — A chunk of mechanoid spacecraft made of steel and gravlite panels.
+R2C4: mechanoid ship chunk
+R2C5: mechanoid ship chunk
+R3C1: orbital scanner, east view — A sensor unit that passively scans for irregular objects orbiting the planet.
+R3C2: orbital scanner, north view
+R3C3: orbital scanner, south view
+R3C4: kid outfit stand, east view — A small display that showcases a single outfit for a child.
+R3C5: kid outfit stand, north view
+R4C1: kid outfit stand, south view
+R4C2: outfit stand_base, east view
+R4C3: outfit stand_base, north view
+R4C4: outfit stand_body, east view
+R4C5: outfit stand_body, north view
+R5C1: outfit stand_body, south view
+R5C2: outfit stand_body child, east view
+R5C3: outfit stand_body child, north view
+R5C4: outfit stand_body child, south view
+R5C5: outfit stand_head, east view
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

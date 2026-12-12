@@ -1,0 +1,22 @@
+Restyle the reference sprite sheet of game item icons. STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. Each cell shows exactly what its label says; different dishes/items must look clearly different from each other, and keep the same number of pieces or portions as the source. COLOR RULE: render every object in neutral grayscale only (no hue), with a full value range from near-white highlights to dark shadows, because the game tints these sprites by material color; only keep the small existing colored accents as they are. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: uranium (stack b) — A dark, heavy metal.
+R1C2: uranium (stack c)
+R1C3: wool
+R1C4: skull (stack a) — A human skull.
+R1C5: skull (stack b)
+R2C1: skull (stack c)
+R2C2: elephant tusk — An elephant's tusk.
+R2C3: healer mech serum — A one-use super-dose of mechanites tuned to heal health conditions.
+R2C4: mech serum neurotrainer
+R2C5: resurrector mech serum — A one-use super-dose of mechanites tuned to resurrect the dead.
+R3C1: thrumbo horn — A thrumbo's horn.
+R3C2: unfinished apparel / unfinished mask — An unfinished piece of an apparel.
+R3C3: unfinished belt — An unfinished piece of a belt.
+R3C4: unfinished gun — An unfinished gun of some kind.
+R3C5: unfinished ghoul prosthetic / unfinished prosthetic / unfinished bionic — An unfinished ghoul prosthetic.
+R4C1: unfinished musical instrument / unfinished piano — An unfinished musical instrument.
+R4C2: unfinished pack — An unfinished piece of a pack.
+R4C3: unfinished thing / unfinished sculpture
+R4C4: unfinished advanced armor — An unfinished piece of high-tech armor.
+R4C5: unfinished weapon / unfinished simple armor — An unfinished weapon.
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

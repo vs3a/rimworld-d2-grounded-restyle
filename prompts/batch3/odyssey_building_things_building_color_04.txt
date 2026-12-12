@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: ruined forklift, east view — A broken forklift, rusted and missing parts.
+R1C2: ruined forklift, north view
+R1C3: ruined forklift, south view
+R1C4: rusted industrial truck, east view — An industrial truck, heavily rusted and abandoned.
+R1C5: rusted industrial truck, north view
+R2C1: rusted industrial truck, south view
+R2C2: rusted open container, east view — A rusted shipping container.
+R2C3: rusted open container, north view
+R2C4: rusted open container, east view
+R2C5: rusted open container, north view
+R3C1: rusted open container, east view
+R3C2: rusted open container, north view
+R3C3: ancient container — A rusted shipping container.
+R3C4: ancient container
+R3C5: ancient container
+R4C1: ancient container
+R4C2: old cardboard box — An soggy cardboard box filled with old detritus.
+R4C3: old cardboard box
+R4C4: old cardboard box
+R4C5: old cardboard box
+R5C1: old cardboard box
+R5C2: old cardboard box
+R5C3: ancient industrial shelf, east view — An industrial shelf covered in rust.
+R5C4: ancient industrial shelf, south view
+R5C5: ancient shelf, east view — An ancient shelf.
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

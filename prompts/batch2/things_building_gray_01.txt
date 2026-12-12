@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. COLOR RULE: render every object in neutral grayscale only (no hue), with a full value range from near-white highlights to dark shadows, because the game tints these sprites by material color; only keep the small existing colored accents as they are. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: grand sculpture — A huge sculpture sized to dominate a room.
+R1C2: grand sculpture
+R1C3: grand sculpture
+R1C4: grand sculpture
+R1C5: grand sculpture
+R2C1: grand sculpture
+R2C2: large sculpture — A person-sized piece of material sculpted into an artistic form.
+R2C3: large sculpture
+R2C4: large sculpture
+R2C5: large sculpture
+R3C1: large sculpture
+R3C2: large sculpture
+R3C3: small sculpture — A torso-sized piece of material sculpted into an artistic form.
+R3C4: small sculpture
+R3C5: small sculpture
+R4C1: small sculpture
+R4C2: small sculpture
+R4C3: small sculpture
+R4C4: snowman — A set of large snowballs piled and shaped to resemble a person.
+R4C5: snowman
+R5C1: snowman
+R5C2: snowman
+R5C3: animal flap_menu icon
+R5C4: animal flap — A doorway hung with thick overlapping strips of fabric or leather.
+R5C5: autodoor_menu icon
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

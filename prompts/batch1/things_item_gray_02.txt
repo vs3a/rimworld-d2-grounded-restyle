@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game item icons. STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. Each cell shows exactly what its label says; different dishes/items must look clearly different from each other, and keep the same number of pieces or portions as the source. COLOR RULE: render every object in neutral grayscale only (no hue), with a full value range from near-white highlights to dark shadows, because the game tints these sprites by material color; only keep the small existing colored accents as they are. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: heavy SMG — A compact, wide-caliber slug-thrower.
+R1C2: machine pistol — A micro-submachine gun.
+R1C3: minigun — A multi-barrel machine gun.
+R1C4: triple rocket launcher — A single-use rocket launcher that fires three large-bore explosive rockets.
+R1C5: smoke launcher — A wide-barreled smoke shell launcher.
+R2C1: sniper rifle — An ancient design of precision sniper rifle.
+R2C2: orbital targeter
+R2C3: orbital bombardment targeter — An ancient targeting apparatus for an orbital bombardment system.
+R2C4: orbital bombardment targeter, east view
+R2C5: orbital bombardment targeter, north view
+R3C1: orbital bombardment targeter, south view
+R3C2: orbital power beam targeter — An ancient targeting unit for a network of power-collection satellites.
+R3C3: orbital power beam targeter, east view
+R3C4: orbital power beam targeter, north view
+R3C5: orbital power beam targeter, south view
+R4C1: death acidifier / neurocalculator — A chest implant for preventing enemy use of captured equipment.
+R4C2: simple meal (vegetarian version: vegetables only, no meat; stack a) — A simple meal quickly cooked from one main ingredient.
+R4C3: simple meal (vegetarian version: vegetables only, no meat; stack b)
+R4C4: simple meal (vegetarian version: vegetables only, no meat; stack c)
+R4C5: egg small (stack a)
+R5C1: egg small (stack b)
+R5C2: cobra egg (fert.) / cobra egg (unfert.) / iguana egg (fert.) / iguana egg (unfert.) / monitor lizard egg (fert.) / monitor lizard egg (unfert.) / alligator egg (fert.) / alligator egg (unfert.) (stack a) — A fertilized cobra egg.
+R5C3: cobra egg (fert.) / cobra egg (unfert.) / iguana egg (fert.) / iguana egg (unfert.) / monitor lizard egg (fert.) / monitor lizard egg (unfert.) / alligator egg (fert.) / alligator egg (unfert.) (stack b)
+R5C4: tortoise egg (fert.) / tortoise egg (unfert.) / sea turtle egg (fert.) / sea turtle egg (unfert.) (stack a) — A fertilized tortoise egg.
+R5C5: tortoise egg (fert.) / tortoise egg (unfert.) / sea turtle egg (fert.) / sea turtle egg (unfert.) (stack b)
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

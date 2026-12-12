@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: tube television, south view — A cathode ray tube display for showing moving pictures with sound.
+R1C2: ancient mech vat, east view — An ancient device capable of forming new mechanoids, and sustaining injured mechanoids while they rejuvenate.
+R1C3: ancient mech vat, north view
+R1C4: ancient mech vat, south view
+R1C5: ancient mech vat, east view
+R2C1: ancient mech vat, north view
+R2C2: ancient mech vat, south view
+R2C3: mech node — A self-powered mechanoid node of unknown function.
+R2C4: mech low-shield — A shielding device which projects a momentum repulsor field.
+R2C5: mech high-shield — A shielding device which projects a momentum repulsor field.
+R3C1: auto charge turret / auto inferno turret / auto mortar — A self-powered turret mounted with a charge blaster.
+R3C2: mini-slugger turret — A self-powered defense turret mounted with a weak but long-ranged slug-thrower.
+R3C3: campfire — Cooks meals and produces heat, and burns out after a few days.
+R3C4: campfire_menu icon
+R3C5: caravan hitching pin
+R4C1: caravan hitching spot — Designates a spot for hitching animals and forming caravans.
+R4C2: cave exit_rope
+R4C3: firefoam popper — When it detects fire, this safety device pops and sprays a fire-retardant foam in a circular field around…
+R4C4: grave, east view — A decent final resting place.
+R4C5: grave, north view
+R5C1: grave, south view
+R5C2: grave, east view
+R5C3: grave, north view
+R5C4: grave, south view
+R5C5: marriage spot — Designates a spot where marriage ceremonies will take place.
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

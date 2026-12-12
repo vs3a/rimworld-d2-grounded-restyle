@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: twisted archotech support_vertical
+R1C2: void monolith_d_left pillar
+R1C3: void monolith_e_left pillar
+R1C4: void monolith_d_right pillar
+R1C5: void monolith_e_right pillar
+R2C1: void monolith — A monolith of unknown age, purpose, and construction.
+R2C2: void monolith
+R2C3: void monolith
+R2C4: void monolith_c_menu icon
+R2C5: void monolith_d_menu icon
+R3C1: void monolith_e_menu icon
+R3C2: void monolith_c_left side
+R3C3: void monolith_d_left side
+R3C4: void monolith_e_left side
+R3C5: void monolith_c_right side
+R4C1: void monolith_d_right side
+R4C2: void monolith_e_right side
+R4C3: void monolith_d_top side
+R4C4: void monolith_e_top side
+R4C5: void monolith_e_pyramid
+R5C1: void sculpture — An unsettling sculpture made from bioferrite.
+R5C2: void sculpture
+R5C3: void sculpture
+R5C4: void sculpture
+R5C5: void sculpture
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

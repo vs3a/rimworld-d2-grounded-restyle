@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+  <v1.7>
+    <li>/</li>
+    <li>Parts/Items</li>
+    <li>Parts/Plants</li>
+    <li>Parts/Animals</li>
+    <li>Parts/Mechanoids</li>
+    <li>Parts/Buildings</li>
+    <li>Parts/Apparel</li>
+    <li>Parts/HairBeards</li>
+    <li>Parts/Bodies</li>
+  </v1.7>
+  <default>
+    <li>/</li>
+    <li>Parts/Items</li>
+    <li>Parts/Plants</li>
+    <li>Parts/Animals</li>
+    <li>Parts/Mechanoids</li>
+    <li>Parts/Buildings</li>
+    <li>Parts/Apparel</li>
+    <li>Parts/HairBeards</li>
+    <li>Parts/Bodies</li>
+  </default>
+</loadFolders>

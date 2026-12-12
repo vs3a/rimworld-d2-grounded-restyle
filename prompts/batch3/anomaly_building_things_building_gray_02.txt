@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. COLOR RULE: render every object in neutral grayscale only (no hue), with a full value range from near-white highlights to dark shadows, because the game tints these sprites by material color; only keep the small existing colored accents as they are. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: electroharvester, south view — An electrical generator that can be placed near a holding platform, where it will draw power from a contained…
+R1C2: electroharvester
+R1C3: endless pit_large
+R1C4: endless pit_medium, east view
+R1C5: endless pit_medium, north view
+R2C1: endless pit_small
+R2C2: fleshmass base_1x1a_outline
+R2C3: fleshmass base_1x1b_outline
+R2C4: fleshmass base_2x2a_outline
+R2C5: fleshmass base_2x2b_outline
+R3C1: fleshmass base_3x3a_outline
+R3C2: fleshmass base_3x3b_outline
+R3C3: frenzy inducer — A scavenged archotech shard mounted in an electrical stimulation frame.
+R3C4: gray box — A strange gray container.
+R3C5: gray box
+R4C1: gray door_jammed
+R4C2: gray door_mover
+R4C3: gray statue — A strange, twisted sculpture shaped into a disturbing form.
+R4C4: gray statue
+R4C5: gray statue
+R5C1: gray statue
+R5C2: gray statue
+R5C3: holding platform — A platform for holding dangerous entities.
+R5C4: holding platform_chain fastener
+R5C5: holding platform_chain fastener_strong outline
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

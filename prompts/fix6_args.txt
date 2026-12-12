@@ -1,0 +1,1 @@
+fix6_anomaly_filth:building fix6_anomaly_fleshmass:building fix6_anomaly_projectile:item fix6_biotech_projectile:item fix6_core_filth:building fix6_core_projectile:item fix6_core_wounds:humanlike fix6_ideology_rug:building fix6_odyssey_filth:building fix6_odyssey_projectile:item fix6_odyssey_wounds:humanlike

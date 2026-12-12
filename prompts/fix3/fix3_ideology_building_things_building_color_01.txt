@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: morbid torch lamp
+R1C2: morbid torch lamp_menu icon
+R1C3: wall torch morbid, east view [ONE wall-mounted torch or sconce exactly as the source; no frame, no box, no grid lines around it]
+R1C4: wall torch morbid_menu icon [ONE wall-mounted torch or sconce exactly as the source; no frame, no box, no grid lines around it]
+R1C5: wall torch morbid, north view [ONE wall-mounted torch or sconce exactly as the source; no frame, no box, no grid lines around it]
+R2C1: wall torch morbid, south view [ONE wall-mounted torch or sconce exactly as the source; no frame, no box, no grid lines around it]
+R2C2: rustic torch lamp
+R2C3: rustic torch lamp_menu icon
+R2C4: wall torch rustic, east view [ONE wall-mounted torch or sconce exactly as the source; no frame, no box, no grid lines around it]
+R2C5: wall torch rustic_menu icon [ONE wall-mounted torch or sconce exactly as the source; no frame, no box, no grid lines around it]
+R3C1: wall torch rustic, north view [ONE wall-mounted torch or sconce exactly as the source; no frame, no box, no grid lines around it]
+R3C2: wall torch rustic, south view [ONE wall-mounted torch or sconce exactly as the source; no frame, no box, no grid lines around it]
+R3C3: spikecore torch lamp
+R3C4: spikecore torch lamp_menu icon
+R3C5: wall torch spikecore, east view [ONE wall-mounted torch or sconce exactly as the source; no frame, no box, no grid lines around it]
+R4C1: wall torch spikecore_menu icon [ONE wall-mounted torch or sconce exactly as the source; no frame, no box, no grid lines around it]
+R4C2: wall torch spikecore, north view [ONE wall-mounted torch or sconce exactly as the source; no frame, no box, no grid lines around it]
+R4C3: techist plant pot
+R4C4: totemic torch lamp
+R4C5: totemic torch lamp_menu icon
+R5C1: wall torch totemic, east view [ONE wall-mounted torch or sconce exactly as the source; no frame, no box, no grid lines around it]
+R5C2: wall torch totemic_menu icon [ONE wall-mounted torch or sconce exactly as the source; no frame, no box, no grid lines around it]
+R5C3: wall torch totemic, north view [ONE wall-mounted torch or sconce exactly as the source; no frame, no box, no grid lines around it]
+R5C4: bonsai pot — This special pot is suitable for planting bonsai trees, which can improve the mood of people nearby and…
+R5C5: burnbong — A wood structure packed with smokeleaf.
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

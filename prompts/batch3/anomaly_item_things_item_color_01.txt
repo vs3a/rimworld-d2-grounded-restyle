@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game item icons. STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Each cell shows exactly what its label says; different dishes/items must look clearly different from each other, and keep the same number of pieces or portions as the source. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: biomutation lance — A limited-use psychic effector.
+R1C2: biomutation lance, east view
+R1C3: biomutation lance, north view
+R1C4: biomutation lance, south view
+R1C5: biomutation pulser — A one-use broad-wave psychic effector created from a dark archotech shard.
+R2C1: shard insanity lance — A limited-use psychic effector.
+R2C2: shard insanity lance, north view
+R2C3: tome — A book which explores dark psychic powers, the void hidden under space, and the dreams of evil…
+R2C4: tome, east view
+R2C5: tome, north view
+R3C1: tome, east view
+R3C2: tome, north view
+R3C3: tome, south view
+R3C4: incinerator — A heavy weapon that can spray a stream of flame into an area.
+R3C5: nerve spiker — A crossbow-like device that throws rough spikes embedded with a paralytic biotoxin.
+R4C1: harbinger seed (stack a) — The seed of a harbinger tree.
+R4C2: harbinger seed (stack b)
+R4C3: harbinger seed (stack c)
+R4C4: monolith fragment — A broken-off fragment of the void monolith.
+R4C5: bioferrite (stack a) — An exotic metal-like fibrous substance with both organic and metallic properties.
+R5C1: bioferrite (stack b)
+R5C2: bioferrite (stack c)
+R5C3: gray flesh sample — This strip of human flesh is stained with a dark and gritty ferrous material.
+R5C4: shard (stack a) — A scavenged fragment of dark archotechnology.
+R5C5: shard (stack b)
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

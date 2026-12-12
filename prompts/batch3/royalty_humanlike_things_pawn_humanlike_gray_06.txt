@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of paper-doll character layers: bodies, heads, hair, beards and worn apparel (east = facing right, north = seen from behind, south = facing the viewer). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. LAYERS: these sprites are stacked on top of each other in game, so every sprite must stay exactly where it is with the same outline. Apparel and hair sprites show ONLY that item: no skin, body, face or head underneath. Keep the game's simple chunky cartoon proportions. NO ARMS: game characters have no arms or hands; apparel is only the torso shell exactly inside the source outline, never add sleeves, arms, hands or hanging cuffs, keep the source's fold lines, seams and pockets where they are. HEADS stay cartoon: same outline shape as the source, the same two big black oval eye dots with a small white highlight at the same place and size, no nose, no mouth, no ears, no cheekbones or eye sockets, soft simple shading only; never realistic or alien-looking faces. COLOR RULE: these sprites are tinted in-game by skin, hair or fabric color, so render them in neutral white-to-gray only (no hue) with full shading values; keep only small existing colored accents. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: grenadier armor (for the thin body type), north view — A variant of marine armor with an integrated frag launcher on the shoulder.
+R1C2: grenadier armor (for the thin body type), south view
+R1C3: gunlink — A targeting computer that helps the user aim.
+R1C4: gunlink, east view
+R1C5: gunlink, north view
+R2C1: gunlink, south view
+R2C2: jump pack — A single-person burst rocket for short-ranged flight.
+R2C3: jump pack, east view
+R2C4: jump pack, south view
+R2C5: ladies hat — A decorative traditional hat with complex embroidery.
+R3C1: ladies hat, east view
+R3C2: ladies hat, north view
+R3C3: ladies hat, south view
+R3C4: locust armor — A variant of recon armor with an integrated burst rocket for short-ranged flight.
+R3C5: locust armor (for the fat body type), east view
+R4C1: locust armor (for the fat body type), north view
+R4C2: locust armor (for the fat body type), south view
+R4C3: locust armor (for the female body type), east view
+R4C4: locust armor (for the female body type), north view
+R4C5: locust armor (for the female body type), south view
+R5C1: locust armor (for the hulk body type), east view
+R5C2: locust armor (for the hulk body type), north view
+R5C3: locust armor (for the hulk body type), south view
+R5C4: locust armor (for the male body type), east view
+R5C5: locust armor (for the male body type), north view
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

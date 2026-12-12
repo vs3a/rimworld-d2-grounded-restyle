@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game plant sprites (side view, base at the bottom). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. Keep each plant's species shape from the source (trunk, leaf and cap shapes); only re-render the surface, do not redesign the plant. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: SNOW OVERLAY LAYER for oak tree: draw ONLY the white snow clumps, no branches, leaves or plant parts
+R1C2: SNOW OVERLAY LAYER for oak tree: draw ONLY the white snow clumps, no branches, leaves or plant parts
+R1C3: SNOW OVERLAY LAYER for oak tree: draw ONLY the white snow clumps, no branches, leaves or plant parts
+R1C4: palm tree — A tropical tree with a tall, naked trunk topped by a cluster of very broad leaves.
+R1C5: palm tree (young immature plant)
+R2C1: pine tree — A large conifer covered with prickly pine cones.
+R2C2: pine tree (young immature plant)
+R2C3: SNOW OVERLAY LAYER for pine tree: draw ONLY the white snow clumps, no branches, leaves or plant parts
+R2C4: SNOW OVERLAY LAYER for pine tree: draw ONLY the white snow clumps, no branches, leaves or plant parts
+R2C5: poplar tree — A softwood tree that grows very fast.
+R3C1: poplar tree (young immature plant)
+R3C2: poplar tree (leafless, bare branches)
+R3C3: poplar tree (leafless, bare branches, young immature plant)
+R3C4: SNOW OVERLAY LAYER for poplar tree: draw ONLY the white snow clumps, no branches, leaves or plant parts
+R3C5: SNOW OVERLAY LAYER for poplar tree: draw ONLY the white snow clumps, no branches, leaves or plant parts
+R4C1: teak tree — An exceptionally strong hardwood tree that grows in warm climates.
+R4C2: teak tree
+R4C3: teak tree (young immature plant)
+R4C4: willow tree — One of the fastest growing shade trees, willows provide a beautiful, leafy canopy.
+R4C5: willow tree
+R5C1: willow tree (young immature plant)
+R5C2: willow tree (leafless, bare branches)
+R5C3: willow tree (leafless, bare branches)
+R5C4: willow tree (leafless, bare branches, young immature plant)
+R5C5: SNOW OVERLAY LAYER for willow tree: draw ONLY the white snow clumps, no branches, leaves or plant parts
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

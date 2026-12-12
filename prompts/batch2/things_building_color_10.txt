@@ -1,0 +1,18 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: IED trap — A pair of high-explosive shells connected to a trigger which detonates on touch or bullet impact.
+R1C2: IED incendiary trap — A pair of incendiary shells connected to a trigger which detonates on touch or bullet impact.
+R1C3: mini-turret gun — A simple automatic gun made to be mounted on a turret.
+R1C4: mortar — Mortar launcher.
+R1C5: turret rocket_menu icon
+R2C1: rocketswarm tube — A rocketswarm tube of the type usually mounted on a rocketswarm launcher turret.
+R2C2: rocketswarm tube
+R2C3: cryptosleep casket / ancient cryptosleep casket / ship cryptosleep casket, east view — A self-powered sarcophagus designed to keep a person in a state of suspended animation for many years.
+R2C4: cryptosleep casket / ancient cryptosleep casket / ship cryptosleep casket, north view
+R2C5: cryptosleep casket / ancient cryptosleep casket / ship cryptosleep casket, south view
+R3C1: cryptosleep casket / ancient cryptosleep casket / ship cryptosleep casket, south view
+R3C2: ship engine, north view — A reactionless Johnson-Tanaka drive capable of launching a ship into orbit, and crawling across the vast…
+R3C3: infinite chemreactor — Slowly generates chemfuel by a complex series of chemical reactions, using atoms extracted from the air.
+R3C4: psychic emanator — An ancient device that projects a soothing psychic field around itself.
+R3C5: vanometric power cell, east view — Generates free energy, forever, without using fuel.
+R4C1: vanometric power cell, north view
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. COLOR RULE: render every object in neutral grayscale only (no hue), with a full value range from near-white highlights to dark shadows, because the game tints these sprites by material color; only keep the small existing colored accents as they are. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: electric crematorium, south view — A huge stone crematorium which vaporizes corpses with extremely high temperatures.
+R1C2: deep drill — A deep-crust drilling rig for extracting minerals from deep under the surface.
+R1C3: fabrication bench, east view — A workbench equipped with advanced tools for producing technological marvels from simpler materials.
+R1C4: fabrication bench, north view
+R1C5: fabrication bench, south view
+R2C1: hopper, east view — Holds resources for use by machines like nutrient paste dispensers.
+R2C2: hopper_menu icon
+R2C3: hopper, north view
+R2C4: hopper, south view
+R2C5: sun lamp — An industrial lamp which lights an area brightly enough to grow crops, but consumes a huge amount of power.
+R3C1: nutrient paste dispenser, east view — A machine that synthesizes edible nutrient paste from organic feedstocks placed in adjacent hoppers.
+R3C2: nutrient paste dispenser, north view
+R3C3: nutrient paste dispenser, south view
+R3C4: biofuel refinery, east view — Refines biological matter like wood or plant matter into chemfuel.
+R3C5: biofuel refinery, south view
+R4C1: hi-tech research bench, east view — A high-tech bench with computers and electronic measurement equipment.
+R4C2: hi-tech research bench, north view
+R4C3: hi-tech research bench, south view
+R4C4: simple research bench, east view — A simple bench with writing implements and simple measurement devices.
+R4C5: simple research bench, north view
+R5C1: simple research bench, south view
+R5C2: butcher table, east view — A heavy table for butchering dead creatures into pieces of raw meat.
+R5C3: butcher table, north view
+R5C4: butcher table, south view
+R5C5: drug lab, east view — A work bench equipped with containers, heaters, and measurement devices for producing various drugs.
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game item icons. STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. Each cell shows exactly what its label says; different dishes/items must look clearly different from each other, and keep the same number of pieces or portions as the source. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: burlap bag
+R1C2: crate front
+R1C3: insect jelly (stack a) — Jelly stored and used as food by oversized insects.
+R1C4: insect jelly (stack b)
+R1C5: insect jelly (stack c)
+R2C1: chemfuel — A volatile liquid chemical.
+R2C2: chocolate (stack a) — A delicious preparation of cocoa seeds ground together with sugar and vanilla.
+R2C3: chocolate (stack b)
+R2C4: chocolate (stack c)
+R2C5: devilstrand (stack a) — Fabric spun from microfibers extracted from devilstrand mushrooms.
+R3C1: devilstrand (stack b)
+R3C2: devilstrand (stack c)
+R3C3: gold (stack a) — The most seductive metal of them all.
+R3C4: gold (stack b)
+R3C5: gold (stack c)
+R4C1: hyperweave (stack a) — Nano-fibers woven into sheets molecule-by-molecule using specialized production mechanites.
+R4C2: hyperweave (stack b)
+R4C3: hyperweave (stack c)
+R4C4: jade (stack a) — A hard, green stone.
+R4C5: jade (stack b)
+R5C1: jade (stack c)
+R5C2: kibble — Animal feed made from mixed meat and plant sources.
+R5C3: meat_big (stack a)
+R5C4: meat_big (stack b)
+R5C5: meat_big (stack c)
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

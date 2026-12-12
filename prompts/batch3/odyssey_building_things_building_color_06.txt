@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: anticraft beam — A massive anti-ship beam weapon.
+R1C2: cave entrance — The entrance to a cave network.
+R1C3: cerebrex core — The thinking mind of the mechanoid swarm.
+R1C4: cerebrex core_brain
+R1C5: cerebrex core_menu icon
+R2C1: destroyed cerebrex core — The smashed neural nexus of the mechanoid swarm that once commanded mechanoids around the planet.
+R2C2: cerebrex stabilizer, east view — A remote shield generator that makes the nearby cerebrex core nearly invincible.
+R2C3: cerebrex stabilizer, north view
+R2C4: cerebrex stabilizer, south view
+R2C5: small chemfuel tank, east view — A chemfuel storage tank that supplies fuel for thrusters on a gravship.
+R3C1: small chemfuel tank, north view
+R3C2: small chemfuel tank, south view
+R3C3: locust cocoon — A stasis cocoon containing a locust.
+R3C4: locust cocoon
+R3C5: locust cocoon
+R4C1: egg sac — A slimy sac containing an insect larva.
+R4C2: egg sac
+R4C3: egg sac
+R4C4: sulfur spout — A naturally-occurring break in the ground from which volcanic gases escape.
+R4C5: grav engine — The ultratech heart of a gravship.
+R5C1: hunter trap — A dormant hunter drone that activates when it detects a threat.
+R5C2: large chemfuel tank, east view — A massive chemfuel storage tank that supplies fuel for thrusters on a gravship.
+R5C3: large chemfuel tank, north view
+R5C4: large chemfuel tank, south view
+R5C5: large thruster, north view — An advanced chemfuel thruster with a heat-resistant vacstone liner.
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

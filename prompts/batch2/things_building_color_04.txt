@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game furniture and building sprites (top-down three-quarter view). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Keep each structure's exact footprint, perspective and proportions; only re-render surfaces and materials. Blueprint or designation sprites stay flat and simple. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: glow pod — A bioluminescent pod produced by giant insects.
+R1C2: hive — A hive of giant insects.
+R1C3: hive
+R1C4: hive
+R1C5: steam geyser — A natural source of high-pressure steam.
+R2C1: ornate door — Divides rooms.
+R2C2: ornate door, east view
+R2C3: ornate door, south view
+R2C4: battery, east view — Stores electricity for later use.
+R2C5: battery, north view
+R3C1: chemfuel powered generator — Produces power by consuming chemfuel.
+R3C2: power switch — Switches power on/off.
+R3C3: power switch_off
+R3C4: solar generator — Produces electricity from sunlight.
+R3C5: watermill generator blades
+R4C1: watermill generator, east view — Produces electricity from a river.
+R4C2: watermill generator, north view
+R4C3: watermill generator, south view
+R4C4: butcher spot — A place for butchering animals.
+R4C5: crafting spot — A place for crafting simple items like knives or bows.
+R5C1: electric smelter, east view — Extracts usable metal from slag chunks and other mixed metal items.
+R5C2: electric smelter, north view
+R5C3: electric smelter, south view
+R5C4: fermenting barrel, east view — A barrel for fermenting raw wort into beer.
+R5C5: fermenting barrel, north view
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game plant sprites (side view, base at the bottom). STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. Keep each plant's species shape from the source (trunk, leaf and cap shapes); only re-render the surface, do not redesign the plant. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: bryolux — A blue moss typically found in deep, dark caves.
+R1C2: bryolux
+R1C3: burned stump — A burned tree stump.
+R1C4: burned stump
+R1C5: bush — A short shrub.
+R2C1: bush
+R2C2: bush (leafless, bare branches)
+R2C3: bush (leafless, bare branches)
+R2C4: SNOW OVERLAY LAYER for bush: draw ONLY the white snow clumps, no branches, leaves or plant parts
+R2C5: SNOW OVERLAY LAYER for bush: draw ONLY the white snow clumps, no branches, leaves or plant parts
+R3C1: chokevine — Tangled masses of cord-like, spiky vines which coil in great masses along the ground.
+R3C2: chokevine
+R3C3: chokevine (leafless, bare branches)
+R3C4: clivia — An unusual plant with tall, pretty flowers.
+R3C5: clivia
+R4C1: corn plant — A tall grain plant which produces ears of soft, edible seeds.
+R4C2: corn plant
+R4C3: corn plant (young immature plant)
+R4C4: cotton plant — A mid-size crop that yields fine white cotton fibers.
+R4C5: cotton plant
+R5C1: cotton plant (young immature plant)
+R5C2: dandelions — A tiny yellow flower which grows in large clusters.
+R5C3: dandelions
+R5C4: dandelions
+R5C5: daylily — A cultivated flower with wide petals and a short lifespan.
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.

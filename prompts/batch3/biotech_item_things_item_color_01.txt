@@ -1,0 +1,27 @@
+Restyle the reference sprite sheet of game item icons. STRICT LAYOUT: keep the exact 5x5 grid; every sprite stays in its exact cell with the same position, size, silhouette, outline shape, pose and facing direction; do not add, remove, merge, crop or reorder any sprite; background must stay flat pure magenta #FF00FF everywhere outside the sprites, no cast shadows on the background, no grid lines, no text, no labels. Each sprite is an isolated 2D game sprite with one consistent thin DARK outline (near-black brown) all around; never a white, light or glowing outline, even on white or pale sprites. HOLES: any magenta area INSIDE a sprite is a transparent hole or opening (face opening, neck hole, gap between parts) and must stay exactly magenta, never fill it. VIEWS: cells with the same object name and different views (east, north, south) are ONE identical object seen from different sides: keep the same design, shape language, materials, colors and details in every view, only the viewing angle changes. Each cell shows exactly what its label says; different dishes/items must look clearly different from each other, and keep the same number of pieces or portions as the source. Keep each sprite's original colors and identity. WHAT EACH CELL IS (use this to draw the correct object, never draw the text):
+R1C1: beam graser — A gamma ray laser which fires a sweeping beam.
+R1C2: charge blaster turret — A small charge blaster designed for use on a defense turret.
+R1C3: flamebow — A simple short selfbow with a load of incendiary arrows.
+R1C4: hellsphere cannon — A ultra-high-power energy pulse projector designed for siegebreaking.
+R1C5: mini-shotgun — A compact, short-range shotgun designed to be mounted on a light combat mechanoid.
+R2C1: needle launcher — This mechanoid weapon is a compact version of the needle gun.
+R2C2: slugthrower — A compact single-shot slug thrower designed to be mounted on a light combat mechanoid.
+R2C3: spiner — A very small gun used by war urchins which quickly fires spine-like projectiles.
+R2C4: tox grenades — Grenades loaded with liquified tox gas.
+R2C5: toxic needle gun — A mechanoid-built gun that fires toxin-infused metal needles.
+R3C1: polux seed (stack a) — The seed of a polux tree.
+R3C2: polux seed (stack b)
+R3C3: polux seed (stack c)
+R3C4: archite capsule — A small capsule containing archites - microscopic machines produced by a superintelligent archotech.
+R3C5: baby food (stack a) — A bland vegetarian mash.
+R4C1: baby food (stack b)
+R4C2: baby food (stack c)
+R4C3: hemogen pack (stack a) — A package of refined hemogen in a specialized container that prevents spoilage.
+R4C4: hemogen pack (stack b)
+R4C5: hemogen pack (stack c)
+R5C1: toxipotatoes — Raw toxipotatoes.
+R5C2: tox shell (stack a) — An artillery shell containing reagents that, when combined, generate deadly tox gas.
+R5C3: tox shell (stack b)
+R5C4: tox shell (stack c)
+R5C5: tox landed
+STYLE: grounded semi-realistic painted look, believable natural materials (fur, wood, stone, cloth, metal) with fine texture, only light wear (no heavy grime, rust or dirt), natural slightly muted palette, soft top-left lighting, thin dark outline.
