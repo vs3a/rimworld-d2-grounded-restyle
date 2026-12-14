@@ -6,6 +6,7 @@
 !/mod_src/
 !/prompts/
 !/overrides/
+!/docs/
 !/mod_D2_combined/
 __pycache__/
 *.log
